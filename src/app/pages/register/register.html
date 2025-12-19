@@ -1,0 +1,15 @@
+<div class="container">
+  <div class="card">
+<h1>Register</h1>
+
+<input #email type="email" placeholder="Email" />
+<br />
+<input #pass type="password" placeholder="Password (min 6)" />
+<br />
+
+<button (click)="onRegister(email.value, pass.value)">Crear cuenta</button>
+
+<p>{{ msg }}</p>
+
+ </div>
+</div>

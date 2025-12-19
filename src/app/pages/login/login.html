@@ -1,0 +1,15 @@
+<div class="container">
+  <div class="card">
+<h1>Login</h1>
+
+<input [(ngModel)]="email" type="email" placeholder="Email" />
+<br />
+<input [(ngModel)]="password" type="password" placeholder="Password" />
+<br />
+
+<button type="button" (click)="onLogin()">Entrar</button>
+
+<p>{{ msg }}</p>
+ </div>
+</div>
+

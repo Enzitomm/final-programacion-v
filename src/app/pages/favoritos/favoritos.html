@@ -1,0 +1,31 @@
+<div class="container">
+  <div class="card">
+    <h1>Mis Favoritos</h1>
+
+    <p class="badge">{{ msg }}</p>
+
+    <ul class="list">
+      <li class="item" *ngFor="let f of favoritos">
+        <div style="display:flex; gap:12px; align-items:center;">
+          <img
+            *ngIf="f.imagen"
+            [src]="f.imagen"
+            [alt]="f.nombre"
+            width="56"
+            height="56"
+            style="border-radius:12px; border:1px solid rgba(255,255,255,.2)"
+          />
+
+          <div>
+            <b>{{ f.nombre }}</b>
+            <small> — {{ f.nota }}</small>
+          </div>
+        </div>
+
+        <button class="btn secondary" (click)="borrar(f.id!)">Eliminar</button>
+      </li>
+    </ul>
+
+    <p *ngIf="!favoritos.length" class="badge">Todavía no agregaste favoritos desde el catálogo.</p>
+  </div>
+</div>

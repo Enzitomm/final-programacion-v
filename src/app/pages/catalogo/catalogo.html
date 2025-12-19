@@ -1,0 +1,35 @@
+<div class="container">
+  <div class="card">
+<h1>Catálogo (API Rick and Morty)</h1>
+
+<input [(ngModel)]="q" placeholder="Buscar personaje..." />
+<button (click)="buscar()">Buscar</button>
+
+<p>{{ msg }}</p>
+
+<ul class="list">
+   <li class="item" *ngFor="let p of personajes">
+  <div style="display:flex; gap:12px; align-items:center;">
+    <img
+      [src]="p.image"
+      [alt]="p.name"
+      width="64"
+      height="64"
+      style="border-radius:12px; border:1px solid rgba(255,255,255,.2)"
+    />
+
+    <div>
+      <b>{{ p.name }}</b><br />
+      <small>{{ p.species }} • {{ p.status }}</small>
+    </div>
+  </div>
+
+  <button class="btn secondary" type="button" (click)="agregarAFavoritos(p)">
+    ❤️ Favorito
+  </button>
+</li>
+
+
+</ul>
+ </div>
+</div>
